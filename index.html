@@ -965,7 +965,7 @@ Keep responses concise, practical, and encouraging. You're speaking to life scie
 async function callClaude(userMessage, history) {
   const messages = [...history, { role: 'user', content: userMessage }];
   try {
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
+    const response = await fetch('AIzaSyC_rctnhQ4HYt6nr8yY7liLNSorQdx8EyM', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
